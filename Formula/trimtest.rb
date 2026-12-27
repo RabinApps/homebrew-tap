@@ -6,25 +6,25 @@ class Trimtest < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RabinApps/trimtest/releases/download/v0.1.10/trimtest-aarch64-apple-darwin.tar.gz"
-      sha256 "44fd473357b6bd2576db2289a8627bc0368bd3b2b506867b8fc6633d103c7cab"
+      url "https://github.com/RabinApps/trimtest/releases/download/v0.1.11/trimtest-aarch64-apple-darwin.tar.gz"
+      sha256 "dce10cc9c6448c72b69d4187e93d03b21c6e7a54f849dac3821b22d6fa9ab4d2"
     end
 
     on_intel do
-      url "https://github.com/RabinApps/trimtest/releases/download/v0.1.10/trimtest-x86_64-apple-darwin.tar.gz"
-      sha256 "d2debcaf464a73bca70eb382f283aa7531c7a708de540a30558c93681189f4b0"
+      url "https://github.com/RabinApps/trimtest/releases/download/v0.1.11/trimtest-x86_64-apple-darwin.tar.gz"
+      sha256 "06ae41d83de2b035cfc339579d26389c1832b8ad6d27f673626e15d52641ad7b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/RabinApps/trimtest/releases/download/v0.1.10/trimtest-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "c45fe6961b6ce6307a47573aaeec6771d4a396088ada4f479e7a97ce87460120"
+      url "https://github.com/RabinApps/trimtest/releases/download/v0.1.11/trimtest-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b1fb5bfa6f7131e38cc3f8bde7e2f7c2b230fb170443bdcb4e12bd31d7cdd7fd"
     end
 
     on_intel do
-      url "https://github.com/RabinApps/trimtest/releases/download/v0.1.10/trimtest-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "ba96ae264277a71fb2068072ecbda9f2202eccd8ee0dda5bf0d7a46bb1c68d65"
+      url "https://github.com/RabinApps/trimtest/releases/download/v0.1.11/trimtest-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "aebd00fb5a3beff2188d1c7986941ba8659c182eb424a7b7d28cfc6ac30e108c"
     end
   end
 
